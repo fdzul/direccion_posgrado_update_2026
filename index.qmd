@@ -36,15 +36,15 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 
 ### Datos Básicos del Estudiante
 
-| Alumno | Título | Protocolo | Institución | Titulado | Función |
+| Alumno | Título | Año | Institución | Titulado | Función |
 |------------|------------|------------|------------|------------|------------|
-| José Guadalupe Ortiz Bacilio | Epidemiología del dengue en Morelos: magnitud, caracterización y tendencias entre 2016-2024 | [link](https://github.com/fdzul/direccion_posgrado/blob/main/protocolo_JGOB.pdf) | Instituto Nacional de Salud Pública | ✅ | Asesor |
-| Laura Gisell Salazar Olvera | Relación entre la presencia de Islas de Calor Urbano y el nicho ecológico de *Aedes aegypti* | [link](https://github.com/fdzul/direccion_posgrado/blob/main/Avances_Tesis_Gissell.pdf) | Colegio de Postgraduados Campos San Luis Potosí | En proceso | Codirector |
-|Karla Andrea Vázquez Moreno| Influencia de los huracanes en la frecuencia y dispersión del dengue en el estado de Guerrero en el periodo 2010-2025| |Instituto Nacional de Salud Pública |✅ |Sinodal |
-|Ana Beatriz Vázquez Rodríguez|Características y determinantes de la dinámica de transmisión del dengue en Cundinamarca-Colombia|c|Instituto Nacional de Salud Pública |✅|Segundo Sinodal |
-|Kazia Huicochea|Diferencias comparativas en el programa de control de dengue antes y después de la implementación de IMSS-Bienestar|c|Instituto Nacional de Salud Pública|✅|Asesor |
-|Zulema Yamileth Cervantes Hernández|Comparación de Redes Neuronales Convolucionales para la Detección de Objetos en Imagenes Satelitales|c|Facultad de Estadística e Informática, Universidad Veracruzana|✅|Co-director|
-|Benjamin Paulino Mendoza Contreras|Segmentacion y Clasificación automática de dípteros hematófagos a partit de imaagenes con aprendizaje profundo|c|Facultad de Estadística e Informática, Universidad Veracruzana|✅|o-director|
+| José Guadalupe Ortiz Bacilio | Epidemiología del dengue en Morelos: magnitud, caracterización y tendencias entre 2016-2024 | 2025 | Instituto Nacional de Salud Pública | ✅ | Asesor |
+| Laura Gisell Salazar Olvera | Relación entre la presencia de Islas de Calor Urbano y el nicho ecológico de *Aedes aegypti* | 2027 | Colegio de Postgraduados Campos San Luis Potosí | En proceso | Co-director |
+|Karla Andrea Vázquez Moreno| Influencia de los huracanes en la frecuencia y dispersión del dengue en el estado de Guerrero en el periodo 2010-2025| 2026 |Instituto Nacional de Salud Pública |✅ |Sinodal |
+|Ana Beatriz Vázquez Rodríguez|Características y determinantes de la dinámica de transmisión del dengue en Cundinamarca-Colombia| 2026 |Instituto Nacional de Salud Pública |✅|Segundo Sinodal |
+|Kazia Huicochea|Diferencias comparativas en el programa de control de dengue antes y después de la implementación de IMSS-Bienestar| 2026 |Instituto Nacional de Salud Pública|✅|Asesor |
+|Zulema Yamileth Cervantes Hernández|Comparación de Redes Neuronales Convolucionales para la Detección de Objetos en Imagenes Satelitales| 2026 |Facultad de Estadística e Informática, Universidad Veracruzana|✅|Co-director|
+|Benjamin Paulino Mendoza Contreras|Segmentacion y Clasificación automática de dípteros hematófagos a partit de imaagenes con aprendizaje profundo| 2026 |Facultad de Estadística e Informática, Universidad Veracruzana|✅|Co-director|
 
 : Datos básicos de la Dirección de Tesis de Posgrado
 
@@ -83,6 +83,14 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 #### Avance de Tesis
 
 [Relación entre la presencia de Islas de Calor Urbano y el nicho ecológico de *Aedes aegypti*](https://github.com/fdzul/direccion_posgrado/blob/main/Avances_Tesis_Gissell.pdf)
+
+
+### Karla Andrea Vázquez Moreno
+
+### Ana Beatriz Vázquez Rodríguez
+
+### Laura Gisell Salazar Olvera
+
 
 ## Conclusión
 
