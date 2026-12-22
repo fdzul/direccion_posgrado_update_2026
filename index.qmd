@@ -22,7 +22,7 @@ Los estudiantes de estos posgrados forman parte de los recursos humanos del futu
 
 ## Objetivo
 
-Dirección de Tesis de Posgrado
+Demostrar la participación de el Dr. Felipe Antonio Dzul Manzanilla en la Dirección de Tesis de Posgrado
 
 ## Material & Métodos
 
@@ -38,6 +38,7 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 
 | Alumno | Título | Año | Institución | Titulado | Función |
 |------------|------------|------------|------------|------------|------------|
+|Itzel Cruz del Moral| Análisis de factores para el abordaje integral de casos de dengue en Veracruz | 2025 | Facultad de Estadística e Informática, Universidad Veracruzana | ✅  |Vocal|
 | José Guadalupe Ortiz Bacilio | Epidemiología del dengue en Morelos: magnitud, caracterización y tendencias entre 2016-2024 | 2025 | Instituto Nacional de Salud Pública | ✅ | Asesor |
 | Laura Gisell Salazar Olvera | Relación entre la presencia de Islas de Calor Urbano y el nicho ecológico de *Aedes aegypti* | 2027 | Colegio de Postgraduados Campos San Luis Potosí | En proceso | Co-director |
 |Karla Andrea Vázquez Moreno| Influencia de los huracanes en la frecuencia y dispersión del dengue en el estado de Guerrero en el periodo 2010-2025| 2026 |Instituto Nacional de Salud Pública |✅ |Sinodal |
@@ -48,50 +49,88 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 
 : Datos básicos de la Dirección de Tesis de Posgrado
 
+
+### Itzel Cruz del Moral
+
+#### Acta de Examen
+
+![](ICM/acta_examen_itzel.png)
+
+#### Portada de Tesis
+
+![](ICM/portada_tesis1.jpeg)
+![](ICM/portada_tesis2.jpeg)
+
+[Link de la tesis publicada por UV](https://www.uv.mx/eme/files/2012/11/Analisis-de-factores-para-el-abordaje-integral-de-casos-de-dengue-en-Veracruz_Reporte-de-aplicacion_Xal_251_24_25-FEI_EME_592_ItzelCruzDelMoral.pdf)
+
 ### José Guadalupe Ortiz Bacilio
 
-#### Portada Protocolo
+#### Acta de Examen
 
-![](portada_protocolo_JGOB.png)
+![](1.JGOB/acta.png)
+#### Constancia de Asesor de Tesis
 
-#### Solicitud de aprobación de nuevo asesor.
-
-[![](comite.jpeg)](https://github.com/fdzul/direccion_posgrado/blob/main/protocolo_JGOB.pdf)
-
-#### Protocolo de Tesis.
-
-[Epidemiología del dengue en Morelos: magnitud, caracterización y tendencias entre 2016-2024](https://github.com/fdzul/direccion_posgrado/blob/main/protocolo_JGOB.pdf)
-
-#### Portada de la Tesis.
-
-![](portada_tesis.png)
-
-#### Acta de Examen.
-
-![](acta.png)
+![](1.JGOB/constancia_asesor.png)
 
 ### Laura Gisell Salazar Olvera
 
-#### Consejo de Tesis
+#### Acta de Examen
 
-![](consejo_guisell.png)
+![](2.LGSO/acta1.png)
+![](2.LGSO/acta2.png)
 
-#### Portada de la tesis
+#### Portada de Tesis
 
-![](portada_avance_tesis_guisell.png)
-
-#### Avance de Tesis
-
-[Relación entre la presencia de Islas de Calor Urbano y el nicho ecológico de *Aedes aegypti*](https://github.com/fdzul/direccion_posgrado/blob/main/Avances_Tesis_Gissell.pdf)
-
+![](2.LGSO/portada_tesis_LGSO.png)
 
 ### Karla Andrea Vázquez Moreno
 
+#### Invitacion Sinodo
+
+![](3.KAVM/invitacion_sinodo.png)
+
+#### Voto Jurado
+
+![](3.KAVM/voto_jurado.png)
+
+#### Portada Tesis
+
+![](3.KAVM/portada_tesis.png)
+
 ### Ana Beatriz Vázquez Rodríguez
 
-### Laura Gisell Salazar Olvera
+#### Invitacion Sinodo
+
+![](4.ABVR/invitacion_sinodo.png)
+
+#### Voto Jurado
+
+![](4.ABVR/voto_jurado.png)
+
+### Kazia Huicochea
+
+#### Invitacion Asesor
+
+![](5.KH/invitacion_asesor.png)
+
+#### Votos Aprobatorios
+
+![](5.KH/votos_aprobatorios.png)
+#### Portada tesis
+
+![](5.KH/portada_tesis.png)
+
+### Zulema Yamileth Cervantes Hernández
+
+#### Constancia de Co-director de Tesis
+
+![](6.ZYCH/codirector_ZYCH.png)
+
+### Benjamin Paulino Mendoza Contreras
+
+#### Constancia de Co-director de Tesis
 
 
 ## Conclusión
 
-En resumen, solo un estudiante de posgrado ha invitado al Dr. FADM a formar parte de su comité de tesis.
+El Dr. Felipe Antonio Dzul Manzanilla, ha participado en la formación de recursos humanos fungiendo como: **a)** vocal de la tesis de especialidad de la Especialidad de Métodos Estadíssticos (EME) de la Universidad Veracruzana (Itzel Cruz del Moral); **b)** Asesor de Tesis de las Maestrías de Salud Pública (José Guadalupe Ortiz Bacilio y Kazia Huicochea) de la Escuela de Salud Pública (ESPM) del Instituto Nacional de Salud Pública (INSP); **c)** Sinodal de la Maestría de la ESPM/INSP (Karla Andrea Vázquez Moreno); **d)** Co-director de tesis de la Licenciatura en Estadística (Zulema Yamileth Cervantes Hernández y Benjamín Paulino Mendoza Contreras) de la Facultad de Estadística e informatica de la UV; y d) Co-director de tesis en el Programa de Posgrado de Innovación en Manejo de Recursos Naturales del Colegio de Posgraduados Campus San Luis Potosí.
