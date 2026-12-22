@@ -1,0 +1,89 @@
+---
+title: "Dirección de Tesis de Posgrado"
+subtitle: Felipe Antonio Dzul Manzanilla | CVU 6172953
+format: 
+  html:
+      theme: flatly
+      code-fold: true
+      toc: true
+      number-sections: true
+title-block-banner: true
+editor: visual
+execute:
+  freeze: auto
+---
+
+## Introducción
+
+La oferta académica de La Escuela de Salud Pública de México del Instituto Nacional de Salud Pública incluye especialidades, [maestrías](https://espm.mx/programaacademico/maestria) y [doctorados](https://espm.mx/programaacademico/doctorado), con orientación profesional y en investigación. La ESPM oferta tres doctorados ( [Doctorado en Salud Pública Integral](https://espm.mx/programaacademico/detalle-doctorado-en-salud-publica-integral), [Doctorado en Ciencias en Salud Pública](https://espm.mx/programaacademico/detalle-doctorado-en-ciencias-en-salud-publica), & [Doctorado en Calidad de los Sistemas de Salud (virtual)](https://espm.mx/programaacademico/detalle-doctorado-calidad-sistemas-salud)) y cinco maestrias ([Maestría en Salud Pública Integral](https://espm.mx/programaacademico/detalle-maestria-en-salud-publica-integral) [Maestría en Ciencias en Salud Pública](https://espm.mx/programaacademico/detalle-maestria-en-ciencias-en-salud-publica) [Maestría en Salud Pública (virtual)](https://espm.mx/programaacademico/detalle-maestria-salud-publica-virtual) [Maestría en Nutrición Clínica INSP - INER - INPer](https://espm.mx/programaacademico/detalle-maestria-en-nutricion-clinica-insp-iner-inper) & [Maestría en Gestión de la Calidad en los Servicios de Salud (virtual)](https://espm.mx/programaacademico/detalle-maestria-gestion-calidad-servicios-de-salud)).
+
+Los estudiantes de estos posgrados forman parte de los recursos humanos del futuro de la salud pública y epidemiología del sistema de salud mexicano. En este sentido uno de los compromisos de los profesionales académicos es formar recursos humados de calidad para que coadyuven y se integren en los campos laborales y ayuden a resolver los problemas nacionales del país (problemas de salud pública). La docencia y la dirección de tesis ayudan a cumplir este compromiso académico.
+
+
+## Objetivo
+
+Dirección de Tesis de Posgrado
+
+## Material & Métodos
+
+Hasta la presente fecha, un estudiante de Doctorado en Salud Pública, un estudiante de la Maestría en Salud Pública con área de concentración en Epidemiología y un estudiante en la Maestría en Sistemas de Salud de la Escuela de Salud Pública del INSP, ha invitado al Dr. FADM a formar parte de su comité de tesis como asesor/sinodal. Por otra parte dos estudiantes de la Facultad de Estadística e Informática de la Universidad Veracruzana  ha invitado a un servidor a formar parte de su comité de tesis como codirector.
+
+Acontinuación en el apartado de resultados, se presenta el nombre del alumno, título del protocolo, la portada del protocolo el link al pdf del protocolo, la institución y la función.
+
+
+
+## Resultados
+
+### Datos Básicos del Estudiante
+
+| Alumno | Título | Protocolo | Institución | Titulado | Función |
+|------------|------------|------------|------------|------------|------------|
+| José Guadalupe Ortiz Bacilio | Epidemiología del dengue en Morelos: magnitud, caracterización y tendencias entre 2016-2024 | [link](https://github.com/fdzul/direccion_posgrado/blob/main/protocolo_JGOB.pdf) | Instituto Nacional de Salud Pública | ✅ | Asesor |
+| Laura Gisell Salazar Olvera | Relación entre la presencia de Islas de Calor Urbano y el nicho ecológico de *Aedes aegypti* | [link](https://github.com/fdzul/direccion_posgrado/blob/main/Avances_Tesis_Gissell.pdf) | Colegio de Postgraduados Campos San Luis Potosí | En proceso | Codirector |
+|Karla Andrea Vázquez Moreno| Influencia de los huracanes en la frecuencia y dispersión del dengue en el estado de Guerrero en el periodo 2010-2025| |Instituto Nacional de Salud Pública |✅ |Sinodal |
+|Ana Beatriz Vázquez Rodríguez|Características y determinantes de la dinámica de transmisión del dengue en Cundinamarca-Colombia|c|Instituto Nacional de Salud Pública |✅|Segundo Sinodal |
+|Kazia Huicochea|Diferencias comparativas en el programa de control de dengue antes y después de la implementación de IMSS-Bienestar|c|Instituto Nacional de Salud Pública|✅|Asesor |
+|Zulema Yamileth Cervantes Hernández|Comparación de Redes Neuronales Convolucionales para la Detección de Objetos en Imagenes Satelitales|c|Facultad de Estadística e Informática, Universidad Veracruzana|✅|Co-director|
+|Benjamin Paulino Mendoza Contreras|Segmentacion y Clasificación automática de dípteros hematófagos a partit de imaagenes con aprendizaje profundo|c|Facultad de Estadística e Informática, Universidad Veracruzana|✅|o-director|
+
+: Datos básicos de la Dirección de Tesis de Posgrado
+
+### José Guadalupe Ortiz Bacilio
+
+#### Portada Protocolo
+
+![](portada_protocolo_JGOB.png)
+
+#### Solicitud de aprobación de nuevo asesor.
+
+[![](comite.jpeg)](https://github.com/fdzul/direccion_posgrado/blob/main/protocolo_JGOB.pdf)
+
+#### Protocolo de Tesis.
+
+[Epidemiología del dengue en Morelos: magnitud, caracterización y tendencias entre 2016-2024](https://github.com/fdzul/direccion_posgrado/blob/main/protocolo_JGOB.pdf)
+
+#### Portada de la Tesis.
+
+![](portada_tesis.png)
+
+#### Acta de Examen.
+
+![](acta.png)
+
+### Laura Gisell Salazar Olvera
+
+#### Consejo de Tesis
+
+![](consejo_guisell.png)
+
+#### Portada de la tesis
+
+![](portada_avance_tesis_guisell.png)
+
+#### Avance de Tesis
+
+[Relación entre la presencia de Islas de Calor Urbano y el nicho ecológico de *Aedes aegypti*](https://github.com/fdzul/direccion_posgrado/blob/main/Avances_Tesis_Gissell.pdf)
+
+## Conclusión
+
+En resumen, solo un estudiante de posgrado ha invitado al Dr. FADM a formar parte de su comité de tesis.
