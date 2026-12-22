@@ -28,8 +28,7 @@ Demostrar la participación de el Dr. Felipe Antonio Dzul Manzanilla en la Direc
 
 Hasta la presente fecha, un estudiante de Doctorado en Salud Pública, un estudiante de la Maestría en Salud Pública con área de concentración en Epidemiología y un estudiante en la Maestría en Sistemas de Salud de la Escuela de Salud Pública del INSP, ha invitado al Dr. FADM a formar parte de su comité de tesis como asesor/sinodal. Por otra parte dos estudiantes de la Facultad de Estadística e Informática de la Universidad Veracruzana  ha invitado a un servidor a formar parte de su comité de tesis como codirector.
 
-Acontinuación en el apartado de resultados, se presenta el nombre del alumno, título del protocolo, la portada del protocolo el link al pdf del protocolo, la institución y la función.
-
+Acontinuación en el apartado de resultados, se presenta el nombre del alumno, título de la tesis, año de titulación, la institución, sí esta titulado (✅  ) o en proceso, y la función.
 
 
 ## Resultados
@@ -49,6 +48,7 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 
 : Datos básicos de la Dirección de Tesis de Posgrado
 
+---
 
 ### Itzel Cruz del Moral
 
@@ -63,14 +63,19 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 
 [Link de la tesis publicada por UV](https://www.uv.mx/eme/files/2012/11/Analisis-de-factores-para-el-abordaje-integral-de-casos-de-dengue-en-Veracruz_Reporte-de-aplicacion_Xal_251_24_25-FEI_EME_592_ItzelCruzDelMoral.pdf)
 
+---
+
 ### José Guadalupe Ortiz Bacilio
 
 #### Acta de Examen
 
 ![](1.JGOB/acta.png)
+
 #### Constancia de Asesor de Tesis
 
 ![](1.JGOB/constancia_asesor.png)
+
+---
 
 ### Laura Gisell Salazar Olvera
 
@@ -82,6 +87,8 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 #### Portada de Tesis
 
 ![](2.LGSO/portada_tesis_LGSO.png)
+
+---
 
 ### Karla Andrea Vázquez Moreno
 
@@ -97,6 +104,8 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 
 ![](3.KAVM/portada_tesis.png)
 
+---
+
 ### Ana Beatriz Vázquez Rodríguez
 
 #### Invitacion Sinodo
@@ -107,6 +116,8 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 
 ![](4.ABVR/voto_jurado.png)
 
+---
+
 ### Kazia Huicochea
 
 #### Invitacion Asesor
@@ -116,15 +127,20 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 #### Votos Aprobatorios
 
 ![](5.KH/votos_aprobatorios.png)
+
 #### Portada tesis
 
 ![](5.KH/portada_tesis.png)
+
+---
 
 ### Zulema Yamileth Cervantes Hernández
 
 #### Constancia de Co-director de Tesis
 
 ![](6.ZYCH/codirector_ZYCH.png)
+
+---
 
 ### Benjamin Paulino Mendoza Contreras
 
