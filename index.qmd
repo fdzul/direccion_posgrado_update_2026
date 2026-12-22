@@ -146,6 +146,7 @@ Acontinuación en el apartado de resultados, se presenta el nombre del alumno, t
 
 #### Constancia de Co-director de Tesis
 
+![](7.BPMC/constancia_codirector.png)
 
 ## Conclusión
 
